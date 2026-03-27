@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Runtime / local Python
+python311/
+
+# Data and checkpoints
+data/
+models/
+logs/
+*.pt
+*.tar.gz
+*.zip
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Large installers
+*.exe

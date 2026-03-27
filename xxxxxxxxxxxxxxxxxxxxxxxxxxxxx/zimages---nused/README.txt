@@ -1,0 +1,1 @@
+Place your dog or cat images in this folder.
