@@ -72,6 +72,16 @@ A second branch tested whether a classifier could name the defect type from a cr
 
 YOLOv8s found **87 of 89** test defects (98.1% macro recall, 94.7% macro precision, 97.8% mAP50) at **120 frames per second**.
 
+### Real detections
+
+Output of the trained YOLOv8s on held-out test tiles (shields it never saw in training). Coral boxes are the model's detections with confidence; green boxes are the human annotations. The last tile is defect-free and the model correctly found nothing.
+
+| Edge defect (0.95) | Split (0.89) | Dent (0.95) | Scratch (0.94) |
+|:---:|:---:|:---:|:---:|
+| ![Edge defect](docs/detections/edge_defect.webp) | ![Split](docs/detections/split.webp) | ![Dent](docs/detections/dent.webp) | ![Scratch](docs/detections/scratch.webp) |
+| **Unhemming (0.93)** | **Cut off (0.95)** | **Hole defect (0.93)** | **No defect: OK** |
+| ![Unhemming](docs/detections/unhemming.webp) | ![Cut off](docs/detections/cut_off.webp) | ![Hole defect](docs/detections/hole_defect.webp) | ![Clean part](docs/detections/clean.webp) |
+
 **Crop classifiers:** DINOv2-S reached 88.9% ± 4.5% macro accuracy, ResNet50-CBAM-FCANet 87.2% ± 4.3%. Dents were hardest, because they look like normal surface shape.
 
 **Operating point for the line.** Lowering the confidence threshold trades false rejects for fewer misses:
