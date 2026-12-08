@@ -2,3 +2,6 @@ torch
 torchvision
 pillow
 opencv-python
+numpy
+pyyaml
+ultralytics>=8.3

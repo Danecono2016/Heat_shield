@@ -1,0 +1,31 @@
+# Training settings of the best model (YOLOv8s, experiment 2E: both augmentations + second camera domain).
+# Use with:  yolo detect train cfg=configs/yolov8s_exp2e.yaml data=configs/dataset.yaml
+task: detect
+mode: train
+model: yolov8s.pt     # COCO-pretrained
+epochs: 200
+patience: 50
+batch: 16
+imgsz: 640
+seed: 0
+deterministic: true
+optimizer: auto
+lr0: 0.01
+lrf: 0.01
+momentum: 0.937
+weight_decay: 0.0005
+warmup_epochs: 3.0
+close_mosaic: 10
+amp: true
+workers: 0
+# Runtime augmentation
+hsv_h: 0.015
+hsv_s: 0.7
+hsv_v: 0.4
+translate: 0.1
+scale: 0.5
+fliplr: 0.5
+mosaic: 1.0
+erasing: 0.4
+auto_augment: randaugment
+name: Exp2E_yolov8s

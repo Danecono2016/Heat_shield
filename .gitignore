@@ -19,3 +19,8 @@ Thumbs.db
 
 # Large installers
 *.exe
+
+# Office lock files and secrets
+~$*
+kaggle.json
+.env

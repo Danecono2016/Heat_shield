@@ -1,0 +1,26 @@
+# Inspection station settings. Paths are relative to where you run the script.
+
+# Detector
+conf: 0.02        # confidence threshold. 0.02 passed 1 of 86 defective tiles and rejected 3 of 56 good tiles on the test set
+iou: 0.5          # IoU used for NMS and for merging boxes from overlapping tiles
+
+# Preprocessing (must match training)
+tile: 640
+stride: 512
+clahe_clip: 2.0
+clahe_grid: 8
+
+# Image quality gate: fail any of these and the part gets REIMAGE.
+# Tune on your own camera and lighting before production.
+min_brightness: 10     # mean grey level, 0-255
+max_brightness: 235
+min_sharpness: 15.0    # variance of the Laplacian; lower means blurrier
+
+# Outputs
+log_csv: logs/inspections.csv   # one row per part, for the ERP import
+
+# Optional PLC link: one JSON line per part over TCP. Leave as null to disable.
+plc: null
+# plc:
+#   host: 192.168.0.10
+#   port: 5020

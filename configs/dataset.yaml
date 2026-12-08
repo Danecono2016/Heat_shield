@@ -1,0 +1,15 @@
+# YOLO dataset definition. Point `path` at your tiled dataset.
+# Images are grayscale + CLAHE, 640 x 640 tiles, split by physical shield (75 : 15 : 10).
+path: ../data/heat_shield_tiles
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: edge_defect
+  1: split
+  2: dent
+  3: scratch
+  4: unhemming
+  5: cut_off
+  6: hole_defect
