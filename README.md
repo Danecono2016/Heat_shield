@@ -2,7 +2,9 @@
 
 Automated visual inspection of stamped automotive heat shields. A camera images each part, a YOLOv8s detector finds defects, and the station gives an **OK**, **NG** or **REIMAGE** verdict that can go to the line PLC and the ERP log.
 
-M.Eng. project, W Booth School of Engineering Practice and Technology, McMaster University, with Ascension Automation Solutions Ltd. (Cambridge, ON). Presented at CVIS 2026 as *Benchmarking Object Detectors and Classifiers on Defects in Automotive Heat Shields*: Daniel Ebere, Timothy Reinhart, Seshasai Srinivasan, Zhen Gao.
+M.Eng. project, W Booth School of Engineering Practice and Technology, McMaster University, with Ascension Automation Solutions Ltd. (Cambridge, ON). **Project page: https://danecono2016.github.io/heat-shield/**
+
+Presented at CVIS 2026 as *Benchmarking Object Detectors and Classifiers on Defects in Automotive Heat Shields*: Daniel Ebere, Timothy Reinhart, Seshasai Srinivasan, Zhen Gao.
 
 ## The problem
 
